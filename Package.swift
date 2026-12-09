@@ -14,8 +14,8 @@ let package = Package(
         ]),
         .binaryTarget(
             name: "libssl",
-            url: "https://github.com/Lakr233/openssl-spm/releases/download/storage.4.0.1/libssl.xcframework.zip",
-            checksum: "ef747218abfc2449c31f533f717965850c9ed7bc0d8dbdd50286087d572b02c4"
+            url: "https://github.com/Lakr233/openssl-spm/releases/download/storage.4.1.1/libssl.xcframework.zip",
+            checksum: "672f935fff4bb207aafe3e39d1c6acb4d5e0e3f6ed8fd188918e91b84df8c58b"
         ),
     ]
 )
